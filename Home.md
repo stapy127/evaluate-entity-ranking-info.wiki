@@ -1,0 +1,33 @@
+# Entity Ranking Evaluation
+
+ขอความร่วมมือเพื่อน ๆ และน้อง ๆ ในการประเมินผลการทำงานของระบบจัดอันดับเอนติตีที่เว็บไซต์ [Evaluation OAGER](http://orion.mikelab.net:22222)
+
+ระบบจัดอันดับเอนติตีจะทำให้คะแนนกับคุณลักษณะ (aspect) ต่าง ๆ ของสินค้าจากรีวิวบนเว็บไซต์ Amazon.com งานของทุก ๆ คนคือทำการให้คะแนนกับคำนามที่น่าจะเป็นคุณลักษณะของสินค้าในรีวิวว่าถูกพูดถึงในแง่ใดเป็นคะแนน -2 (แง่ลบมากที่สุด), -1, 0 (ไม่เป็นทั้งแง่บวกและแง่ลบ), 1, 2 (แง่บวกมากที่สุด) หรือ Not an aspect (คำนามคำนี้ไม่ใช่คุณลักษณะของสินค้า)
+
+## การใช้งานเว็บไซต์ประเมินผล
+
+หน้าแรกให้ใส่ชื่อเล่นของตัวเองเป็นภาษาอังกฤษเพื่อทำการล็อกอิน
+
+[[https://github.com/SuttipatNew/evaluate-entity-ranking-info/blob/master/images/login.PNG|alt=login]]
+
+ในหน้าถัดมาจะพบกับรายการ ID ของสินค้า คลิกเลือกรายการเพื่อแสดงรายการ ID ของผู้รีวิว
+
+[[https://github.com/SuttipatNew/evaluate-entity-ranking-info/blob/master/images/products.PNG|alt=products]]
+
+รายการ ID ของผู้รีวิวที่ทำการรีวิวสินค้าชิ้นนี้ คลิกเลือกรายการเพื่อแสดงรายการประโยคในรีวิว
+
+[[https://github.com/SuttipatNew/evaluate-entity-ranking-info/blob/master/images/reviews.PNG|alt=reviews]]
+
+รายการประโยคในรีวิว คลิกเลือกรายการเพื่อแสดงรายการคำนามที่น่าจะเป็นคุณลักษณะของสินค้า
+
+[[https://github.com/SuttipatNew/evaluate-entity-ranking-info/blob/master/images/sentences.PNG|alt=sentences]]
+
+หน้าการประเมินคำนามที่น่าจะเป็นคุณลักษณะของสินค้า
+
+[[https://github.com/SuttipatNew/evaluate-entity-ranking-info/blob/master/images/aspects.PNG|alt=aspects]]
+
+## ตัวอย่างการประเมิน
+
+[[https://github.com/SuttipatNew/evaluate-entity-ranking-info/blob/master/images/example_2.PNG|alt=example]]
+
+คำว่า picture quality ถูกขยายด้วยคำคุณศัพท์ good ซึ่งมีความหมายในแง่บวก แต่ไม่ได้ดีมาก ๆ จึงให้คะแนนคำนี้เป็น 1 จากกนั้นกดปุ่ม Submit เพื่อบันทึกข้อมูล
